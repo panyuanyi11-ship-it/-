@@ -1,0 +1,3 @@
+".\Objects\main.obj" 
+TO ".\Objects\Î¹Óã»ú" 
+PRINT(".\Listings\Î¹Óã»ú.m51") RAMSIZE(256) 
